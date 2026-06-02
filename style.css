@@ -1,0 +1,58 @@
+/* Body ir visa mājaslapas daļa */
+
+body{
+
+    /* Noņem noklusējuma malas */
+    margin: 0;
+
+    /* Melns fons */
+    background: black;
+
+    /* Izmanto Flexbox izkārtojumu */
+    display: flex;
+
+    /* Novieto elementus vertikāli */
+    flex-direction: column;
+
+    /* Centrē elementus horizontāli */
+    align-items: center;
+
+    /* Centrē elementus vertikāli */
+    justify-content: center;
+
+    /* Aizņem visu ekrāna augstumu */
+    height: 100vh;
+
+}
+
+
+/* Start pogas izskats */
+
+button{
+
+    /* Attālums pogas iekšpusē */
+    padding: 15px 30px;
+
+    /* Teksta izmērs */
+    font-size: 20px;
+
+    /* Attālums no canvas */
+    margin-bottom: 10px;
+
+    /* Kursors kļūst par roku */
+    cursor: pointer;
+
+}
+
+
+/* Canvas jeb spēles laukums */
+
+canvas{
+
+    /* Tumši pelēks fons */
+    background: #111;
+
+    /* Balta apmale */
+    border: 2px solid white;
+
+}

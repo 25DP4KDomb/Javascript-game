@@ -1,0 +1,25 @@
+# Projekta apraksts
+
+## Pamata spēles funkcionalitāte
+
+Šajā projektā tika izveidota 2D spēle, izmantojot HTML, CSS un JavaScript. Spēlētājs kontrolē sarkanu kvadrātu ar tastatūras bulttaustiņiem. Spēles laukumu veido vairāki grīdas bloki. Kad spēlētājs uzkāpj uz bloka, tā dzīvība pakāpeniski samazinās. Kad bloka dzīvība sasniedz nulli, bloks pazūd. Spēlētāja uzdevums ir pārvietoties pa laukumu un izvairīties no nokrišanas. Ja zem spēlētāja vairs nav neviena bloka, spēle beidzas un tiek parādīts uzraksts "GAME OVER". Spēli iespējams sākt ar START pogu.
+
+## Lielākās grūtības projekta izstrādē
+
+Lielākās grūtības bija izveidot pareizu sadursmju pārbaudi starp spēlētāju un blokiem. Tāpat bija jānodrošina, lai spēlētājs nevarētu iziet ārpus spēles laukuma robežām. Vēl viena grūtība bija panākt, lai spēle pareizi apstātos pēc zaudēšanas un būtu iespējams to sākt no jauna.
+
+## Projekta pilnveidotība un iespējamie uzlabojumi
+
+Projekts ir pabeigts un pilnībā funkcionējošs. Spēlētājs var pārvietoties, bloki sabrūk, darbojas spēles sākšana un zaudēšanas mehānisms. Nākotnē projektu varētu papildināt ar punktu sistēmu, vairākiem līmeņiem, taimeri, skaņas efektiem, animācijām, labāku grafisko noformējumu un ienaidniekiem, kas padarītu spēli interesantāku.
+
+## Mākslīgā intelekta izmantošana
+
+Projekta izstrādē tika izmantota mākslīgā intelekta palīdzība. Tas palīdzēja izdomāt spēles ideju, izskaidrot koda darbību, atrast un labot kļūdas, kā arī pievienot komentārus kodam. Tomēr projekta darbības principus un izmantoto kodu es izpratu un pielāgoju savām vajadzībām.
+
+## Izmantotie ārējie resursi
+
+Projekta izstrādē tika izmantotas HTML, CSS un JavaScript standarta iespējas. Netika izmantotas papildu bibliotēkas vai spēļu dzinēji. Kā palīgrīks tika izmantots ChatGPT, lai palīdzētu ar koda izveidi, labošanām un paskaidrojumiem.
+
+## Pašvērtējums
+
+Mans pašvērtējums ir 8 balles no 10. Projekts ir pabeigts, darbojas bez būtiskām kļūdām un satur visas galvenās prasītās funkcijas. Kods ir sakārtots un komentēts. Uzskatu, ka esmu pelnījis šādu vērtējumu, jo spēle ir funkcionējoša un demonstrē JavaScript, HTML un CSS zināšanu pielietošanu praksē. Vienlaikus projektu vēl būtu iespējams papildināt ar sarežģītākām funkcijām un uzlabotu dizainu.
